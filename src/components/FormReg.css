@@ -1,0 +1,48 @@
+body {
+    background: linear-gradient(to right, rgb(58, 32, 77), rgb(130, 9, 216));
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    margin: 10px;
+    width: 50%;
+    text-align: left;
+}
+
+.radio {
+    display: flex;
+    gap: 10px;
+    position: relative;
+    left: 0px;
+    right: 0;
+    align-items: center;
+}
+
+.radio label {
+    width: auto;
+    margin: 0;
+}
+
+input {
+    background: linear-gradient(to right, rgb(43, 4, 71), rgb(21, 3, 34));
+    color: white;
+    border: none;
+    outline: none;
+    padding: 8px;
+    border-radius: 20px;
+    width: 50%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn {
+    width: 15%;
+    height: 50%;
+}

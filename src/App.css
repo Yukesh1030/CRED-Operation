@@ -1,0 +1,23 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    background: linear-gradient(to right, indigo, #3808aa);
+    padding: 20px;
+    width: 100%;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.link {
+    color: #fff;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: #ffffff8e;
+    text-decoration: none;
+}

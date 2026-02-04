@@ -1,0 +1,88 @@
+.cred-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.cred-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.cred-table {
+  width: 100%;
+  max-width: 800px;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cred-table th,
+.cred-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.cred-table th {
+  background-color: #f4f4f4;
+  color: #333;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+.cred-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.cred-table input[type="text"] {
+  width: 90%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.cred-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+  margin: 0 5px;
+  font-size: 0.9rem;
+}
+button{
+    width: 100%;
+}
+
+.cred-btn.delete {
+  background-color: #e74c3c;
+  margin-bottom: 10px;
+}
+
+.cred-btn.delete:hover {
+  background-color: #c0392b;
+}
+
+.cred-btn.update {
+  background-color: #3498db;
+}
+
+.cred-btn.update:hover {
+  background-color: #2980b9;
+}
+
+.cred-btn.add {
+  background-color: #2ecc71;
+  width: 100%;
+}
+
+.cred-btn.add:hover {
+  background-color: #27ae60;
+}
